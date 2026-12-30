@@ -13,6 +13,12 @@ A student signs in and can:
 
 The interface is in Turkish. The questions in the screenshot are sample data.
 
+## The course project
+
+I tested interest with Instagram ads for three weeks. The landing page got 56 visitors, 17 of them clicked register and 16 signed up. That is a small sample, and I only measured sign-ups, not how much people used the app afterwards.
+
+The course ended with a demo investor pitch: [pitch deck](docs/pitch-deck.pdf). Its budget and funding figures are a course exercise, and it includes flashcards and personalised learning, which this code doesn't have. I didn't take the project further after the course; this repository is a cleaned-up copy of its code.
+
 ## How it works
 
 ```mermaid
@@ -36,7 +42,7 @@ React, TypeScript, Vite, Tailwind, Firebase, Zod.
 - Nothing checks whether an answer is correct. Gemini can be wrong, and a student may not notice.
 - There is no limit per student, so one account could use up the Gemini quota.
 - Files are cut at 50,000 characters, and the app says so. Scanned PDFs have no text to read, so they don't work.
-- Summaries and tests are saved, but there is no page yet to open old ones.
+- Summaries and tests are saved, but there is no page to open old ones.
 
 ## Run it
 
